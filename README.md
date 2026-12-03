@@ -114,8 +114,14 @@ analysis.lookup("254499", state="WA")             # points profile for one occup
 
 The script asks the dashboard's own Qlik engine for the published **Count EOIs** measure, so the department's `<20` suppression is preserved exactly.
 
-## Source and attribution
+## Source and licence
 
-Data: Department of Home Affairs, SkillSelect EOI dashboard, data current to 30/11/2026, extracted 3 December 2026. This project is not affiliated with or endorsed by the Department. Check the Department's copyright terms before republishing the data, and credit the Department as the source. Nothing here is migration advice.
+**Data:** Source: Australian Government Department of Home Affairs, SkillSelect EOI data (data current to 30/11/2026, extracted 3 December 2026). Licensed under [Creative Commons Attribution 3.0 Australia (CC BY 3.0 AU)](https://creativecommons.org/licenses/by/3.0/au/), as set out in the Department's [copyright and disclaimer](https://www.homeaffairs.gov.au/access-and-accountability/using-our-website/copyright-and-disclaimer) page.
 
-Code is released under the MIT License (see `LICENSE`).
+Changes made to the published data: tables were exported from the dashboard and split into CSVs, and the `data/processed` copies add typed columns plus `masked` / lower / upper bound columns. Counts are otherwise unchanged, and small counts stay suppressed as `<20`, exactly as the Department publishes them.
+
+If you reuse the data, please keep the same attribution.
+
+This project is not affiliated with or endorsed by the Department of Home Affairs. Nothing here is migration advice. Check the official SkillSelect pages before making decisions.
+
+**Code:** MIT License (see `LICENSE`). The MIT licence covers the code only, not the data.
