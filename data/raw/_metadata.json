@@ -1,0 +1,24 @@
+{
+  "source": "SkillSelect EOI dashboard (Department of Home Affairs), Qlik app aaac76b5-ad30-477e-9ca0-472f8ab57fc8",
+  "visa": "190SAS Skilled Australian Sponsored",
+  "measure": "Count EOIs (masked: <20 shown as \"<20\")",
+  "extracted_at": "2026-12-03T10:51:59.078Z",
+  "data_current_to": "30/11/2026",
+  "tables": {
+    "eoi_by_status": 120,
+    "eoi_by_state": 1080,
+    "eoi_by_points": 2018,
+    "eoi_by_state_points": 14581,
+    "eoi_by_occupation": 35644,
+    "eoi_by_english_test_score": 360,
+    "eoi_by_australian_study": 240,
+    "eoi_by_professional_year": 240,
+    "eoi_by_specialist_education": 238,
+    "eoi_by_regional_study": 240,
+    "eoi_by_community_language": 240,
+    "eoi_by_partner_skills": 360,
+    "eoi_by_occupation_group": 17738,
+    "latest_occ_state_points": 54117,
+    "latest_by_month_submitted": 219
+  }
+}
